@@ -2,8 +2,7 @@
 
 A clean, interactive basketball scorecard web application for tracking live scores between **Home** and **Guest** teams. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies.
 
-### 🔗 [Live Demo](https://muhammadusmanDasti.github.io/Basketball-Scorecard/)
-
+### 🔗 [Live Demo](https://muhammadUsmanDasti.github.io/Basketball-Scorecard/)
 ---
 
 ## ✨ Features
@@ -85,27 +84,6 @@ Basketball-Scorecard/
 - **CSS3** — Flexbox layout, custom styling, responsive design
 - **JavaScript (ES6)** — Vanilla JS for DOM manipulation and state management
 - **Google Fonts** — [Orbitron](https://fonts.google.com/specimen/Orbitron) for the digital scoreboard aesthetic
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here are some ideas for enhancements:
-
-- [ ] Add a **Reset** button to clear all scores and history
-- [ ] Implement a **game timer** with countdown functionality
-- [ ] Add **team name customization**
-- [ ] Make the layout **fully responsive** for mobile devices
-- [ ] Add **sound effects** on score updates
-- [ ] Support **dark/light theme toggle**
-
-### Steps to Contribute
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ---
 
